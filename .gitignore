@@ -22,3 +22,5 @@
 .obsidian/
 __pycache__/
 *.tmp
+
+/02_Work/wrightin-work/.local/

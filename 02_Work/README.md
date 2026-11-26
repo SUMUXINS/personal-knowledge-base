@@ -16,3 +16,5 @@
 - [People](People/)　工作协作对象及其角色，仅记录必要信息。
 - [Resources](Resources/)　工具、文档、参考资料、常用链接。
 - [Job-Search](Job-Search/)　如有需要，记录求职、简历、面试和机会。
+
+[Codex 换机迁移](wrightin-work/README.md)

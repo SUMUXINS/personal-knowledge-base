@@ -29,7 +29,7 @@ paths.each do |p|
     next
   end
   next if p.end_with?('/.gitkeep')
-  unless p.end_with?('.md','.rb','.yml') || p == '.gitignore'
+  unless p.end_with?('.md','.rb','.yml','.py') || p == '.gitignore'
     warnings << p
     next
   end
